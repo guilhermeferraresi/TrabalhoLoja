@@ -1,0 +1,139 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\3ds\\Desktop\\Projeto_Loja\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D42587B2-7A3F-49F3-8289-435B5BA248D7}|ProjetoLoja\\ProjetoLoja.csproj|c:\\users\\3ds\\desktop\\projeto_loja\\projetoloja\\repositorio\\produtorepositorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D42587B2-7A3F-49F3-8289-435B5BA248D7}|ProjetoLoja\\ProjetoLoja.csproj|solutionrelative:projetoloja\\repositorio\\produtorepositorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D42587B2-7A3F-49F3-8289-435B5BA248D7}|ProjetoLoja\\ProjetoLoja.csproj|c:\\users\\3ds\\desktop\\projeto_loja\\projetoloja\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D42587B2-7A3F-49F3-8289-435B5BA248D7}|ProjetoLoja\\ProjetoLoja.csproj|solutionrelative:projetoloja\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D42587B2-7A3F-49F3-8289-435B5BA248D7}|ProjetoLoja\\ProjetoLoja.csproj|c:\\users\\3ds\\desktop\\projeto_loja\\projetoloja\\controllers\\carrinhocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D42587B2-7A3F-49F3-8289-435B5BA248D7}|ProjetoLoja\\ProjetoLoja.csproj|solutionrelative:projetoloja\\controllers\\carrinhocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D42587B2-7A3F-49F3-8289-435B5BA248D7}|ProjetoLoja\\ProjetoLoja.csproj|c:\\users\\3ds\\desktop\\projeto_loja\\projetoloja\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D42587B2-7A3F-49F3-8289-435B5BA248D7}|ProjetoLoja\\ProjetoLoja.csproj|solutionrelative:projetoloja\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D42587B2-7A3F-49F3-8289-435B5BA248D7}|ProjetoLoja\\ProjetoLoja.csproj|c:\\users\\3ds\\desktop\\projeto_loja\\projetoloja\\views\\carrinho\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D42587B2-7A3F-49F3-8289-435B5BA248D7}|ProjetoLoja\\ProjetoLoja.csproj|solutionrelative:projetoloja\\views\\carrinho\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D42587B2-7A3F-49F3-8289-435B5BA248D7}|ProjetoLoja\\ProjetoLoja.csproj|c:\\users\\3ds\\desktop\\projeto_loja\\projetoloja\\repositorio\\carrinhorepositorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D42587B2-7A3F-49F3-8289-435B5BA248D7}|ProjetoLoja\\ProjetoLoja.csproj|solutionrelative:projetoloja\\repositorio\\carrinhorepositorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D42587B2-7A3F-49F3-8289-435B5BA248D7}|ProjetoLoja\\ProjetoLoja.csproj|c:\\users\\3ds\\desktop\\projeto_loja\\projetoloja\\models\\itemcarrinho.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D42587B2-7A3F-49F3-8289-435B5BA248D7}|ProjetoLoja\\ProjetoLoja.csproj|solutionrelative:projetoloja\\models\\itemcarrinho.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\3ds\\Desktop\\Projeto_Loja\\ProjetoLoja\\Program.cs",
+              "RelativeDocumentMoniker": "ProjetoLoja\\Program.cs",
+              "ToolTip": "C:\\Users\\3ds\\Desktop\\Projeto_Loja\\ProjetoLoja\\Program.cs",
+              "RelativeToolTip": "ProjetoLoja\\Program.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAADwvxMAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T11:20:59.096Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\3ds\\Desktop\\Projeto_Loja\\ProjetoLoja\\Views\\Carrinho\\Index.cshtml",
+              "RelativeDocumentMoniker": "ProjetoLoja\\Views\\Carrinho\\Index.cshtml",
+              "ToolTip": "C:\\Users\\3ds\\Desktop\\Projeto_Loja\\ProjetoLoja\\Views\\Carrinho\\Index.cshtml",
+              "RelativeToolTip": "ProjetoLoja\\Views\\Carrinho\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-10T11:13:52.158Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CarrinhoRepositorio.cs",
+              "DocumentMoniker": "C:\\Users\\3ds\\Desktop\\Projeto_Loja\\ProjetoLoja\\Repositorio\\CarrinhoRepositorio.cs",
+              "RelativeDocumentMoniker": "ProjetoLoja\\Repositorio\\CarrinhoRepositorio.cs",
+              "ToolTip": "C:\\Users\\3ds\\Desktop\\Projeto_Loja\\ProjetoLoja\\Repositorio\\CarrinhoRepositorio.cs",
+              "RelativeToolTip": "ProjetoLoja\\Repositorio\\CarrinhoRepositorio.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T11:00:44.539Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CarrinhoController.cs",
+              "DocumentMoniker": "C:\\Users\\3ds\\Desktop\\Projeto_Loja\\ProjetoLoja\\Controllers\\CarrinhoController.cs",
+              "RelativeDocumentMoniker": "ProjetoLoja\\Controllers\\CarrinhoController.cs",
+              "ToolTip": "C:\\Users\\3ds\\Desktop\\Projeto_Loja\\ProjetoLoja\\Controllers\\CarrinhoController.cs",
+              "RelativeToolTip": "ProjetoLoja\\Controllers\\CarrinhoController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T10:44:38.205Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ItemCarrinho.cs",
+              "DocumentMoniker": "C:\\Users\\3ds\\Desktop\\Projeto_Loja\\ProjetoLoja\\Models\\ItemCarrinho.cs",
+              "RelativeDocumentMoniker": "ProjetoLoja\\Models\\ItemCarrinho.cs",
+              "ToolTip": "C:\\Users\\3ds\\Desktop\\Projeto_Loja\\ProjetoLoja\\Models\\ItemCarrinho.cs",
+              "RelativeToolTip": "ProjetoLoja\\Models\\ItemCarrinho.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAcAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T10:40:24.672Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ProdutoRepositorio.cs",
+              "DocumentMoniker": "C:\\Users\\3ds\\Desktop\\Projeto_Loja\\ProjetoLoja\\Repositorio\\ProdutoRepositorio.cs",
+              "RelativeDocumentMoniker": "ProjetoLoja\\Repositorio\\ProdutoRepositorio.cs",
+              "ToolTip": "C:\\Users\\3ds\\Desktop\\Projeto_Loja\\ProjetoLoja\\Repositorio\\ProdutoRepositorio.cs",
+              "RelativeToolTip": "ProjetoLoja\\Repositorio\\ProdutoRepositorio.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABoAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T11:29:20.42Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\3ds\\Desktop\\Projeto_Loja\\ProjetoLoja\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "ProjetoLoja\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\3ds\\Desktop\\Projeto_Loja\\ProjetoLoja\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "ProjetoLoja\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T11:27:29.416Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
